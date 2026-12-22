@@ -165,7 +165,7 @@ function FilterButton({ label, active, onClick, className = "" }: { label: strin
 function StartCta() {
   return (
     <Link
-      href="#our-work-form"
+      href="#inquiry"
       className="group flex items-center justify-center gap-2.5 rounded-control bg-gradient-to-r from-azure to-azure-deep py-3 text-[0.9375rem] font-medium tracking-wide text-white transition-all duration-300 hover:brightness-110"
     >
       Let&apos;s Start
