@@ -1,0 +1,3 @@
+tmux attach -t axora
+cd ~/axora && git pull
+ls -a | grep -iE "docker|compose"
