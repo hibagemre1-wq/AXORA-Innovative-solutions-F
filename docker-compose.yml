@@ -1,0 +1,11 @@
+services:
+  axora:
+    build: .
+    image: axora:latest
+    container_name: axora
+    restart: always
+    env_file:
+      - .env.local
+    ports:
+      - "127.0.0.1:3000:3000"
+    mem_limit: 512m
